@@ -228,6 +228,11 @@ AIS-01/
 
 ---
 
+## 📁 Repository Structure
+<img width="2530" height="1382" alt="example" src="https://github.com/user-attachments/assets/e6aa4834-8a0e-4b34-9a91-34a2089ccc81" />
+
+---
+
 ## 🗺️ Future Roadmap
 
 - [ ] **Obstacle Avoidance:** Add ultrasonic (`HC-SR04`) or ToF sensors for dynamic aisle navigation.
