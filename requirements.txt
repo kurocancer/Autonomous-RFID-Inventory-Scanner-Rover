@@ -1,0 +1,6 @@
+opencv-python
+pyzbar
+Flask
+gpiozero
+mfrc522
+RPi.GPIO
