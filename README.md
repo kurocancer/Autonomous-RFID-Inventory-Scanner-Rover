@@ -18,7 +18,7 @@ Manual inventory audits in retail stores, stockrooms, and warehouses are slow, r
 By combining **optical 1D/2D Barcode & QR recognition** (`OpenCV` + `pyzbar`) with **13.56 MHz SPI RFID reading** (`MFRC522`), AIS-01 patrols aisles using a timed **"Step-and-Scan"** rhythm, logs deduplicated stock data locally into **SQLite3**, and streams a live annotated **MJPEG video feed** to a **Flask** web dashboard over Wi-Fi.
 
 <div align="center">
-  <img src="assets/prototype.jpg" alt="AIS-01 Prototype" width="75%" />
+  <img src="assets/prototype.jpeg" alt="AIS-01 Prototype" width="75%" />
 </div>
 
 ---
