@@ -241,8 +241,8 @@ AIS-01/
 - **Johane E Kuro** ([@kurocancer](https://github.com/kurocancer))
 - **Devisaran**
 - **Akshit Jaswal**
-- **Abhishek**
-- **Sania**
+- **Abhishek** ([@abhisheknaik09](https://github.com/Abhisheknaik09))
+- **Sania** ([@m1dn1ght-ra1n](https://github.com/m1dn1ght-ra1n))
 - **Nora**
 
 ---
