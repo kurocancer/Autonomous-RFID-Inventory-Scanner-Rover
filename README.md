@@ -239,7 +239,7 @@ AIS-01/
 ## 👥 Team
 
 - **Johane E Kuro** ([@kurocancer](https://github.com/kurocancer))
-- **Devisaran**
+- **Devisaran** ([@saran729](https://github.com/saran729))
 - **Akshit Jaswal**
 - **Abhishek** ([@abhisheknaik09](https://github.com/Abhisheknaik09))
 - **Sania** ([@m1dn1ght-ra1n](https://github.com/m1dn1ght-ra1n))
